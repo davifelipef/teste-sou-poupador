@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: clamp(300px, 80vw, 60rem);
+    margin: auto;
+    padding: clamp(1em, 2vw, 3em);
+    text-align: center;
+}
+
+.question {
+    margin-bottom: clamp(3em, 2vw, 2em);
+    text-align: justify;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: clamp(0.5em, 1vw, 1em) clamp(1em, 2vw, 2em);
+    cursor: pointer;
+    font-size: clamp(0.9em, 1vw, 1.2em);
+    border-radius: clamp(4px, 1vw, 10px); /* Bordas flexíveis */
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#result {
+    margin-top: clamp(1em, 2vw, 2em);
+    font-weight: bold;
+    font-size: clamp(1em, 2vw, 1.5em);
+    text-align:justify;
+}
